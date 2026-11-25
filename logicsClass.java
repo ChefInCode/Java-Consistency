@@ -1,4 +1,3 @@
-import java.util.Arrays;
 import java.util.*;
 
 public class logicsClass implements logicsInterface {
@@ -1932,6 +1931,15 @@ public class logicsClass implements logicsInterface {
             map.put("fries", map.get("potato"));
         if (map.containsKey("salad"))
             map.put("spinach", map.get("salad"));
+        return map;
+    }
+
+    @Override
+    public Map<String, String> mapAB2(Map<String, String> map) {
+        if (map.containsKey("a") && map.containsKey("b") && map.get("a").equals(map.get("b"))) {
+            map.remove("a");
+            map.remove("b");
+        }
         return map;
     }
 
