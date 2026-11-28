@@ -181,4 +181,5 @@ public interface logicsInterface {
       public Map<String, String> topping2(Map<String, String> map);
       public Map<String, String> topping3(Map<String, String> map);
       public Map<String, String> mapAB2(Map<String, String> map);
+      public Map<String, String> mapAB3(Map<String, String> map);
 }
