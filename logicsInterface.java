@@ -184,4 +184,5 @@ public interface logicsInterface {
       public Map<String, String> mapAB3(Map<String, String> map);
       public Map<String, String> mapAB4(Map<String, String> map);
       public Map<String, Integer> word0(String[] strings);
+      public Map<String, Integer> wordLen(String[] strings);
 }
