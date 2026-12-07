@@ -1153,5 +1153,11 @@ public class dailyLogics {
         // wordLen(["this", "and", "that", "and"]) → {"that": 4, "and": 3, "this": 4}
         // wordLen(["code", "code", "code", "bug"]) → {"code": 4, "bug": 3}
         System.out.println(lc.wordLen(new String[]{"a", "bb", "a", "bb"}));
+
+        //Given an array of non-empty strings, create and return a Map<String, String> as follows: for each string add its first character as a key with its last character as the value.
+        // pairs(["code", "bug"]) → {"b": "g", "c": "e"}
+        // pairs(["man", "moon", "main"]) → {"m": "n"}
+        // pairs(["man", "moon", "good", "night"]) → {"g": "d", "m": "n", "n": "t"}
+        System.out.println(lc.pairs(new String[]{"code", "bug"}));
     }
 }
