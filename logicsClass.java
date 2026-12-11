@@ -1999,4 +1999,13 @@ public class logicsClass implements logicsInterface {
         return map;
     }
 
+    @Override
+    public Map<String, Integer> wordCount(String[] strings) {
+        Map<String, Integer> map = new HashMap<String, Integer>();
+        for (String str : strings) {
+            map.put(str, !map.containsKey(str) ? 1 : map.get(str) + 1);
+        }
+        return map;
+    }
+
 }

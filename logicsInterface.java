@@ -186,4 +186,5 @@ public interface logicsInterface {
       public Map<String, Integer> word0(String[] strings);
       public Map<String, Integer> wordLen(String[] strings);
       public Map<String, String> pairs(String[] strings);
+      public Map<String, Integer> wordCount(String[] strings);
 }
