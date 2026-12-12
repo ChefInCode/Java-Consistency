@@ -1165,5 +1165,11 @@ public class dailyLogics {
         // wordCount(["c", "b", "a"]) → {"a": 1, "b": 1, "c": 1}
         // wordCount(["c", "c", "c", "c"]) → {"c": 4}
         System.out.println(lc.wordCount(new String[]{"a", "b", "a", "c", "b"}));
+
+        //Given an array of non-empty strings, return a Map<String, String> with a key for every different first character seen, with the value of all the strings starting with that character appended together in the order they appear in the array.
+        // firstChar(["salt", "tea", "soda", "toast"]) → {"s": "saltsoda", "t": "teatoast"}
+        // firstChar(["aa", "bb", "cc", "aAA", "cCC", "d"]) → {"a": "aaaAA", "b": "bb", "c": "cccCC", "d": "d"}
+        // firstChar([]) → {}
+        System.out.println(lc.firstChar(new String[]{"salt", "tea", "soda", "toast"}));
     }
 }

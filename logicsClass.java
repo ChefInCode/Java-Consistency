@@ -2008,4 +2008,19 @@ public class logicsClass implements logicsInterface {
         return map;
     }
 
+    @Override
+    public Map<String, String> firstChar(String[] strings) {
+        Map<String, String> map = new HashMap<String, String>();
+        for (String str : strings) {
+            if (map.containsKey(String.valueOf(str.charAt(0)))) {
+                map.put(String.valueOf(str.charAt(0)), map.get(String.valueOf(str.charAt(0))) + str);
+            } else {
+                map.put(String.valueOf(str.charAt(0)), str);
+            }
+        }
+
+        return map;
+
+    }
+
 }
