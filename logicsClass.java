@@ -2023,4 +2023,39 @@ public class logicsClass implements logicsInterface {
 
     }
 
+    @Override
+    public String wordAppend(String[] strings) {
+        Map<String, Integer> map = new HashMap<String, Integer>();
+        String res = "";
+
+        for (String str : strings) {
+            int count = map.getOrDefault(str, 0) + 1;
+            map.put(str, count);
+            if (count % 2 == 0) {
+                res += str;
+            }
+        }
+
+        return res;
+    }
+
+    @Override
+    public Map<String, Boolean> wordMultiple(String[] strings) {
+        Map<String, Boolean> map = new HashMap<String, Boolean>();
+        Map<String, Integer> mapCount = new HashMap<String, Integer>();
+
+        for (String str : strings) {
+            int count = mapCount.getOrDefault(str, 0) + 1;
+            mapCount.put(str, count);
+            if (count >= 2) {
+                map.put(str, true);
+            } else {
+                map.put(str, false);
+            }
+        }
+
+        return map;
+
+    }
+
 }

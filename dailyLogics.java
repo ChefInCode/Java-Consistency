@@ -1,5 +1,6 @@
 import java.util.Arrays;
 import java.util.HashMap;
+import java.util.Map;
 
 public class dailyLogics {
     public static void main(String[] args) {
@@ -1171,5 +1172,17 @@ public class dailyLogics {
         // firstChar(["aa", "bb", "cc", "aAA", "cCC", "d"]) → {"a": "aaaAA", "b": "bb", "c": "cccCC", "d": "d"}
         // firstChar([]) → {}
         System.out.println(lc.firstChar(new String[]{"salt", "tea", "soda", "toast"}));
+
+        //Loop over the given array of strings to build a result string like this: when a string appears the 2nd, 4th, 6th, etc. time in the array, append the string to the result. Return the empty string if no string appears a 2nd time.
+        // wordAppend(["a", "b", "a"]) → "a"
+        // wordAppend(["a", "b", "a", "c", "a", "d", "a"]) → "aa"
+        // wordAppend(["a", "", "a"]) → "a"
+        System.out.println(lc.wordAppend(new String[]{"a", "b", "a"}));
+
+        //Given an array of strings, return a Map<String, Boolean> where each different string is a key and its value is true if that string appears 2 or more times in the array.
+        // wordMultiple(["a", "b", "a", "c", "b"]) → {"a": true, "b": true, "c": false}
+        // wordMultiple(["c", "b", "a"]) → {"a": false, "b": false, "c": false}
+        // wordMultiple(["c", "c", "c", "c"]) → {"c": true}
+        System.out.println(lc.wordMultiple(new String[]{"a", "b", "a", "c", "b"}));
     }
 }
