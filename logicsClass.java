@@ -2058,4 +2058,39 @@ public class logicsClass implements logicsInterface {
 
     }
 
+    @Override
+    public String[] allSwap(String[] strings) {
+        String temp = "";
+        int[] index = new int[strings.length];
+        Arrays.fill(index, -1);
+        int count = 0;
+        for (int i = 0; i < strings.length; i++) {
+            for (int j = i + 1; j < strings.length; j++) {
+
+                if (String.valueOf(strings[i].charAt(0)).equals(String.valueOf(strings[j].charAt(0)))
+                        && !checkValue(index, i) && !checkValue(index, j)) {
+                    temp = strings[j];
+                    strings[j] = strings[i];
+                    strings[i] = temp;
+                    index[count++] = i;
+                    index[count++] = j;
+                    break;
+                }
+
+            }
+
+        }
+        return strings;
+    }
+
+    public boolean checkValue(int[] arr, int value) {
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] == value) {
+                return true;
+            }
+        }
+        return false;
+
+    }
+
 }
