@@ -191,5 +191,6 @@ public interface logicsInterface {
       public String wordAppend(String[] strings);
       public Map<String, Boolean> wordMultiple(String[] strings);
       public String[] allSwap(String[] strings);
+      public String[] firstSwap(String[] strings);
 
 }
