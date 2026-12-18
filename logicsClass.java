@@ -2093,6 +2093,7 @@ public class logicsClass implements logicsInterface {
 
     }
 
+    @Override
     public String[] firstSwap(String[] strings) {
         String temp = "";
         int[] index = new int[strings.length];
@@ -2119,6 +2120,10 @@ public class logicsClass implements logicsInterface {
         }
         return strings;
 
+    }
+
+    public int factorial(int n) {
+        return n <= 1 ? 1 : n * factorial(n - 1);
     }
 
 }

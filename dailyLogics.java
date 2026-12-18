@@ -1196,5 +1196,11 @@ public class dailyLogics {
         // firstSwap(["ax", "bx", "cx", "cy", "by", "ay", "aaa", "azz"]) → ["ay", "by", "cy", "cx", "bx", "ax", "aaa", "azz"]
         // firstSwap(["ax", "bx", "ay", "by", "ai", "aj", "bx", "by"]) → ["ay", "by", "ax", "bx", "ai", "aj", "bx", "by"]
         System.out.println(Arrays.toString(lc.firstSwap(new String[]{"ab", "ac"})));
+
+        //Given n of 1 or more, return the factorial of n, which is n * (n-1) * (n-2) ... 1. Compute the result recursively (without loops).
+        // factorial(1) → 1
+        // factorial(2) → 2
+        // factorial(3) → 6
+        System.out.println(lc.factorial(1));
     }
 }

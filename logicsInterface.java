@@ -192,5 +192,6 @@ public interface logicsInterface {
       public Map<String, Boolean> wordMultiple(String[] strings);
       public String[] allSwap(String[] strings);
       public String[] firstSwap(String[] strings);
+      public int factorial(int n);
 
 }
