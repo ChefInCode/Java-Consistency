@@ -1202,5 +1202,11 @@ public class dailyLogics {
         // factorial(2) → 2
         // factorial(3) → 6
         System.out.println(lc.factorial(1));
+
+        //We have a number of bunnies and each bunny has two big floppy ears. We want to compute the total number of ears across all the bunnies recursively (without loops or multiplication).
+        // bunnyEars(0) → 0
+        // bunnyEars(1) → 2
+        // bunnyEars(2) → 4
+        System.out.println(lc.bunnyEars(0));
     }
 }

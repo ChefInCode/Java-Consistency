@@ -193,5 +193,6 @@ public interface logicsInterface {
       public String[] allSwap(String[] strings);
       public String[] firstSwap(String[] strings);
       public int factorial(int n);
+      public int bunnyEars(int bunnies);
 
 }

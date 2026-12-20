@@ -2122,8 +2122,14 @@ public class logicsClass implements logicsInterface {
 
     }
 
+    @Override
     public int factorial(int n) {
         return n <= 1 ? 1 : n * factorial(n - 1);
+    }
+
+    @Override
+    public int bunnyEars(int bunnies) {
+        return 2 * bunnies;
     }
 
 }
