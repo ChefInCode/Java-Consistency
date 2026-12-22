@@ -194,5 +194,6 @@ public interface logicsInterface {
       public String[] firstSwap(String[] strings);
       public int factorial(int n);
       public int bunnyEars(int bunnies);
+      public int fibonacci(int n);
 
 }
