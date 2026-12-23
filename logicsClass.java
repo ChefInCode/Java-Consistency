@@ -2137,4 +2137,15 @@ public class logicsClass implements logicsInterface {
         return n >= 2 ? fibonacci(n - 1) + fibonacci(n - 2) : n == 0 ? 0 : 1;
     }
 
+    @Override
+    public int bunnyEars2(int bunnies) {
+        if (bunnies <= 0)
+            return 0;
+        return checkValue(bunnies) + bunnyEars2(bunnies - 1);
+    }
+
+    public int checkValue(int n) {
+        return (n % 2 == 0) ? 3 : 2;
+    }
+
 }
