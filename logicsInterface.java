@@ -196,5 +196,6 @@ public interface logicsInterface {
       public int bunnyEars(int bunnies);
       public int fibonacci(int n);
       public int bunnyEars2(int bunnies);
+      public int triangle(int rows);
 
 }
