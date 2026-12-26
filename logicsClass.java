@@ -2155,4 +2155,11 @@ public class logicsClass implements logicsInterface {
         return rows + triangle(rows - 1);
     }
 
+    @Override
+    public int sumDigits(int n) {
+        if (n < 1)
+            return 0;
+        return (n % 10) + sumDigits(n / 10);
+    }
+
 }
