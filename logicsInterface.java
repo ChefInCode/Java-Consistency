@@ -198,5 +198,6 @@ public interface logicsInterface {
       public int bunnyEars2(int bunnies);
       public int triangle(int rows);
       public int sumDigits(int n);
+      public int count7(int n);
 
 }
