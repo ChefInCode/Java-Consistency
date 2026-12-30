@@ -2169,4 +2169,11 @@ public class logicsClass implements logicsInterface {
         return ((n % 10 == 7) ? 1 : 0) + count7(n / 10);
     }
 
+    @Override
+    public int count8(int n) {
+        if (n < 1)
+            return 0;
+        return (n % 100 == 88 ? 2 : n % 10 == 8 ? 1 : 0) + count8(n / 10);
+    }
+
 }

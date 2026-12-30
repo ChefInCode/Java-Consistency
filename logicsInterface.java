@@ -199,5 +199,6 @@ public interface logicsInterface {
       public int triangle(int rows);
       public int sumDigits(int n);
       public int count7(int n);
+      public int count8(int n);
 
 }
