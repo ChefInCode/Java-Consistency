@@ -201,5 +201,6 @@ public interface logicsInterface {
       public int count7(int n);
       public int count8(int n);
       public int powerN(int base, int n);
+      public int countX(String str);
 
 }

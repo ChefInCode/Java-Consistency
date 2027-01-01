@@ -2183,4 +2183,12 @@ public class logicsClass implements logicsInterface {
         return base * powerN(base, n - 1);
     }
 
+    @Override
+    public int countX(String str) {
+        if (str.length() < 1)
+            return 0;
+        return str.substring(0, 1).contains("x") ? 1 + countX(str.substring(1, str.length()))
+                : 0 + countX(str.substring(1, str.length()));
+    }
+
 }

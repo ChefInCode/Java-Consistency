@@ -1250,5 +1250,11 @@ public class dailyLogics {
         // powerN(3, 2) → 9
         // powerN(3, 3) → 27
         System.out.println(lc.powerN(3, 1));
+
+        //Given a string, compute recursively (no loops) the number of lowercase 'x' chars in the string.
+        // countX("xxhixx") → 4
+        // countX("xhixhix") → 3
+        // countX("hi") → 0
+        System.out.println(lc.countX("xxhixx"));
     }
 }
