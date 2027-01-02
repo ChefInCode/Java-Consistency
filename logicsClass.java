@@ -2191,4 +2191,12 @@ public class logicsClass implements logicsInterface {
                 : 0 + countX(str.substring(1, str.length()));
     }
 
+    @Override
+    public int countHi(String str) {
+        if (str.length() < 2)
+            return 0;
+        return str.substring(0, 2).equals("hi") ? 1 + countHi(str.substring(2, str.length()))
+                : 0 + countHi(str.substring(1, str.length()));
+    }
+
 }

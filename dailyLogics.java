@@ -1256,5 +1256,11 @@ public class dailyLogics {
         // countX("xhixhix") → 3
         // countX("hi") → 0
         System.out.println(lc.countX("xxhixx"));
+
+        //Given a string, compute recursively (no loops) the number of times lowercase "hi" appears in the string.
+        // countHi("xxhixx") → 1
+        // countHi("xhixhix") → 2
+        // countHi("hi") → 1
+        System.out.println(lc.countHi("xxhixx"));
     }
 }
